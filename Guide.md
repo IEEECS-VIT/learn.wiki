@@ -4,7 +4,7 @@
 
 Before you dive into learning specifics about a platform, make sure you have a fair idea of the language, as mentioned in the [web page](http://ieeecs-vit.github.io/learn/). For those starting out with Android, that would be Java, and for Windows would be C# (or VB, less popular).
 
-You should read a book and first start by writing programs on the Console window, because that keeps things simple as you learn. Good IDE options:
+You should **read a book** and first start by writing programs on the Console window, because that keeps things simple as you learn. Good IDE options:
 * Netbeans or Eclipse for Java
 * Visual Studio or LINQPad for C#
 
