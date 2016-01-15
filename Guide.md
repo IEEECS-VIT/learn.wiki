@@ -18,8 +18,8 @@ Before you get into app development of any sort, make small programs and test va
 * collections - lists and dictionaries
 * multi-threading, starting multiple processes and handling them
 
-Resources on tutorials are available [here](http://www.ieeecsvit.com/material), and a Google search should get you good book suggestions.
-
 ## Web Development
 
 (this section is pending)
+
+Resources on tutorials are available [here](http://www.ieeecsvit.com/material), and a Google search should get you good book suggestions.
